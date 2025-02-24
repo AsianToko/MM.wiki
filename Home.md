@@ -1,1 +1,1 @@
-Welcome to the MM wiki!
+Welkom bij de wiki van Movie Matching! 
