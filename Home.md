@@ -14,7 +14,7 @@ Susan: Frontend
 
 ## Brainstormen van onderwerp en ontwerp
 
-We begonnen met het brainstormen van ideeën door op een blaadje iedereen zijn top drie onderwerpen te noteren en daarna samen in overleg een keuzen te maken. Dit zag er zo uit: ![WhatsApp Image 2025-02-25 at 00 46 12](https://github.com/user-attachments/assets/fc4946a0-72ec-4370-a5bb-c6b2c45cda6a)
+We begonnen met het brainstormen van ideeën door op een blaadje iedereen zijn top drie onderwerpen te noteren en daarna samen in overleg een keuzen te maken. Dit zag er zo uit: <img width="641" alt="Screenshot 2025-02-27 at 13 47 13" src="https://github.com/user-attachments/assets/203bd6b3-1c14-49fb-a801-bed3788c5758" />
 
 Nadat we ons idee hadden bedacht moeten we natuurlijk een naam hebben. We hebben gekozen voor 'Movie Matching.'
 
