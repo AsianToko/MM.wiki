@@ -11,8 +11,8 @@ Julius: Backend
 Lam: Back & frontend
 Susan: Frontend
 
-
-## Brainstormen van onderwerp en ontwerp
+## Week 1
+### Brainstormen van onderwerp en ontwerp
 
 We begonnen met het brainstormen van ideeën door op een blaadje iedereen zijn top drie onderwerpen te noteren en daarna samen in overleg een keuzen te maken. Dit zag er zo uit: <img width="641" alt="Screenshot 2025-02-27 at 13 47 13" src="https://github.com/user-attachments/assets/203bd6b3-1c14-49fb-a801-bed3788c5758" />
 
