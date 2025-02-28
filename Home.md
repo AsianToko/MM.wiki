@@ -14,7 +14,9 @@ Susan: Frontend (Teamleider)
 ## Week 1
 ### Brainstormen van onderwerp
 
-We begonnen met het brainstormen van ideeën door op een blaadje iedereen zijn top drie onderwerpen te noteren en daarna samen in overleg een keuzen te maken. Dit zag er zo uit: <img width="641" alt="Screenshot 2025-02-27 at 13 47 13" src="https://github.com/user-attachments/assets/203bd6b3-1c14-49fb-a801-bed3788c5758" />
+We begonnen met het brainstormen van ideeën door op een blaadje iedereen zijn top drie onderwerpen te noteren en daarna samen in overleg een keuzen te maken. Dit zag er zo uit: 
+<img width="881" alt="Screenshot 2025-02-28 at 16 08 40" src="https://github.com/user-attachments/assets/f1126a5f-e0ba-4ab6-9086-1fbee2c96f18" />
+
 
 We hebben ervoor gekozen om een movie matching website te maken. We gaan dus een site maken waarop een gebruiker een account aan kan maken en in kan loggen. Nadat je een account hebt gemaakt krijg je een vraag over welk genre je het liefst kijkt. Nadat je deze voorkeur hebt aangegeven kom je op de home pagina van de site waar je voorgestelde films te zien krijgt op basis van je gekozen voorkeur. Er is ook een pagina waar je vrienden kunt toevoegen. Je kunt dan zien welke vrienden dezelfde interesses hebben als jij. je kunt dan gemakkelijk met je vrienden communiceren dat je samen naar een bepaalde film kunt gaan met elkaar.
 
