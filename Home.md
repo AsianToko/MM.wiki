@@ -19,11 +19,10 @@ We begonnen met het brainstormen van ideeën door op een blaadje iedereen zijn t
 We hebben ervoor gekozen om een movie matching website te maken. We gaan dus een site maken waarop een gebruiker een account aan kan maken en in kan loggen. Nadat je een account hebt gemaakt krijg je een vraag over welk genre je het liefst kijkt. Nadat je deze voorkeur hebt aangegeven kom je op de home pagina van de site waar je voorgestelde films te zien krijgt op basis van je gekozen voorkeur. Er is ook een pagina waar je vrienden kunt toevoegen. Je kunt dan zien welke vrienden dezelfde interesses hebben als jij. je kunt dan gemakkelijk met je vrienden communiceren dat je samen naar een bepaalde film kunt gaan met elkaar.
 
 Nadat we een onderwerp voor onze site hadden bedacht moeten we natuurlijk een naam hebben. We hebben gekozen voor 'Movie Matching.' Dit is een simpele, maar toch leuke naam die makkelijk van de tong rolt.
-
-### Eerste code
+##  Eerste code
 
 Nu we ons idee hebben, gaan we al meteen een VScode bestand aanmaken met alle benodigde onderdelen. Denk dan bijvoorbeeld aan MongoDB, Express en EJS. Ook gebruiken we alvast wat code die we eerder hebben gemaakt om zo een redelijke basis neer te leggen.
 
-### Doelgroep
+## Doelgroep
 
 We gaan ons concept vooral baseren op studenten/jongvolwassenen. Dit doen we omdat deze doelgroep veel films kijkt en met vrienden leuke dingen willen doen.
