@@ -22,4 +22,6 @@ We hebben ervoor gekozen om een movie matching website te maken. We gaan dus een
 
 Nu we ons idee hebben, gaan we al meteen een VScode bestand aanmaken met alle benodigde onderdelen. Denk dan bijvoorbeeld aan MongoDB, Express en EJS. Ook gebruiken we alvast wat code die we eerder hebben gemaakt om zo een redelijke basis neer te leggen.
 
+### De doelgroep
 
+De doelgroep waar wij ons project op willen baseren is....
