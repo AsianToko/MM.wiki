@@ -6,10 +6,10 @@ In deze wiki gaan wij ons process vastleggen van hoe wij onze Movie Matching web
 
 Ons team bestaat uit Julius, Lam, Susan en Mats. We hebben ook een simpele taak verdeling gemaakt waar we ons graag aan willen houden, maar uiteraard zullen we elkaar ook helpen op andere gebieden als er iets niet lukt of waar meerdere mensen voor nodig zijn.
 
-Mats: Back & frontend ('Teamleider')
+Mats: Back & frontend
 Julius: Backend
 Lam: Back & frontend
-Susan: Frontend
+Susan: Frontend (Teamleider)
 
 ## Week 1
 ### Brainstormen van onderwerp en ontwerp
