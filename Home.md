@@ -23,7 +23,7 @@ We hebben ervoor gekozen om een movie matching website te maken. We gaan dus een
 Nadat we een onderwerp voor onze site hadden bedacht moeten we natuurlijk een naam hebben. We hebben gekozen voor 'Movie Matching.' Dit is een simpele, maar toch leuke naam die makkelijk van de tong rolt.
 ##  Eerste code
 
-Nu we ons idee hebben, gaan we al meteen een VScode bestand aanmaken met alle benodigde onderdelen. Denk dan bijvoorbeeld aan MongoDB, Express en EJS. Ook gebruiken we alvast wat code die we eerder hebben gemaakt om zo een redelijke basis neer te leggen.
+Nu we ons idee hebben, gaan we al meteen een VScode bestand aanmaken met alle benodigde onderdelen. Denk dan bijvoorbeeld aan MongoDB, Express en EJS. Ook gebruiken we alvast wat code die we eerder hebben gemaakt om zo een redelijke basis neer te leggen. We hebben de MongoDB werkend gekregen zodat je nu een account kan maken, en in kan loggen. Ook krijg je meteen een berichtje te zien met je eigen gebruikersnaam. Ook is er gelet op error codes.
 
 ## Doelgroep
 
