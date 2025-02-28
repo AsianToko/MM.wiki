@@ -12,16 +12,18 @@ Lam: Back & frontend
 Susan: Frontend (Teamleider)
 
 ## Week 1
-### Brainstormen van onderwerp en ontwerp
+### Brainstormen van onderwerp
 
 We begonnen met het brainstormen van ideeën door op een blaadje iedereen zijn top drie onderwerpen te noteren en daarna samen in overleg een keuzen te maken. Dit zag er zo uit: <img width="641" alt="Screenshot 2025-02-27 at 13 47 13" src="https://github.com/user-attachments/assets/203bd6b3-1c14-49fb-a801-bed3788c5758" />
 
-Nadat we ons idee hadden bedacht moeten we natuurlijk een naam hebben. We hebben gekozen voor 'Movie Matching.'
+We hebben ervoor gekozen om een movie matching website te maken. We gaan dus een site maken waarop een gebruiker een account aan kan maken en in kan loggen. Nadat je een account hebt gemaakt krijg je een vraag over welk genre je het liefst kijkt. Nadat je deze voorkeur hebt aangegeven kom je op de home pagina van de site waar je voorgestelde films te zien krijgt op basis van je gekozen voorkeur. Er is ook een pagina waar je vrienden kunt toevoegen. Je kunt dan zien welke vrienden dezelfde interesses hebben als jij. je kunt dan gemakkelijk met je vrienden communiceren dat je samen naar een bepaalde film kunt gaan met elkaar.
 
-We hebben ervoor gekozen om een movie matching website te maken. We gaan dus een site maken waarop een gebruiker een account aan kan maken en in kan loggen. Daarna kan de gebruiker de films filteren en sorteren om zo tot de juiste film te komen. Alle voorkeuren en selecties worden dan aan hun profiel gekoppeld en opgeslagen.
+Nadat we een onderwerp voor onze site hadden bedacht moeten we natuurlijk een naam hebben. We hebben gekozen voor 'Movie Matching.' Dit is een simpele, maar toch leuke naam die makkelijk van de tong rolt.
+
+### Eerste code
 
 Nu we ons idee hebben, gaan we al meteen een VScode bestand aanmaken met alle benodigde onderdelen. Denk dan bijvoorbeeld aan MongoDB, Express en EJS. Ook gebruiken we alvast wat code die we eerder hebben gemaakt om zo een redelijke basis neer te leggen.
 
-### De doelgroep
+### Doelgroep
 
-De doelgroep waar wij ons project op willen baseren is....
+We gaan ons concept vooral baseren op studenten/jongvolwassenen. Dit doen we omdat deze doelgroep veel films kijkt en met vrienden leuke dingen willen doen.
