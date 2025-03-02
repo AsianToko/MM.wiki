@@ -14,7 +14,7 @@ Susan: Frontend (Teamleider)
 ## Week 1
 ### Brainstormen van onderwerp
 
-Wij zijn begonnen met het brainstormen van ideeën door allemaal individueel onze eigen onderwerpen te noteren.  Vervolgens hebben wij aan de hand van de resultaten geprobeerd samen tot een onderwerp te komen.
+Wij zijn begonnen met het brainstormen van ideeën door allemaal individueel onze eigen onderwerpen te noteren. Vervolgens zijn wij aan de hand van de resultaten op het onderwerp "Films" gekomen.
 <img width="881" alt="Screenshot 2025-02-28 at 16 08 40" src="https://github.com/user-attachments/assets/f1126a5f-e0ba-4ab6-9086-1fbee2c96f18" />
 
 
