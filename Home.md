@@ -14,7 +14,7 @@ Susan: Frontend (Teamleider)
 ## Week 1
 ### Brainstormen van onderwerp
 
-We begonnen met het brainstormen van ideeën door op een blaadje iedereen zijn top drie onderwerpen te noteren en daarna samen in overleg een keuzen te maken. Dit zag er zo uit: 
+Wij zijn begonnen met het brainstormen van ideeën door allemaal individueel onze eigen onderwerpen te noteren.  Vervolgens hebben wij aan de hand van de resultaten geprobeerd samen tot een onderwerp te komen.
 <img width="881" alt="Screenshot 2025-02-28 at 16 08 40" src="https://github.com/user-attachments/assets/f1126a5f-e0ba-4ab6-9086-1fbee2c96f18" />
 
 
