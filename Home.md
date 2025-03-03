@@ -30,7 +30,7 @@ Ons concept zal voornamelijk gericht zijn op bioscoop bezoekers. De website is b
 - (Wanneer de gebruiker de site bezoekt, wil hij een statistiek zien van al zijn bekeken films om bij te houden wat hij allemaal al heeft bekeken.)
 
 ### Wireframes
-Nadat wij het concept hebben uitgewerkt zijn wij begonnen aan het ontwerpen van de website in Figma. Wij hebben wireframes gemaakt voor de belangrijkste pagina's en functionaliteiten om wat richtlijnen te creëren waaraan wij ons kunnen houden tijdens de start van het coderen. (zie afbeeldingen hieronder).
+Nadat wij het concept hebben uitgewerkt zijn wij begonnen aan het ontwerpen van de website in Figma. Wij hebben wireframes gemaakt voor de belangrijkste pagina's en functionaliteiten om wat richtlijnen te creëren waaraan wij ons kunnen houden tijdens de start van het coderen. (zie onderstaande afbeeldingen).
 
 ###  Eerste code
 Nu we ons idee hebben, gaan we al meteen een VScode bestand aanmaken met alle benodigde onderdelen. Denk dan bijvoorbeeld aan MongoDB, Express en EJS. Ook gebruiken we alvast wat code die we eerder hebben gemaakt om zo een redelijke basis neer te leggen. We hebben de MongoDB werkend gekregen zodat je nu een account kan maken, en in kan loggen. Ook krijg je meteen een berichtje te zien met je eigen gebruikersnaam. Ook is er gelet op error codes.
