@@ -1,7 +1,6 @@
 # Welkom bij de wiki van Movie Matching! 
 
 ## Wat gaan we in deze wiki laten zien?
-
 In deze wiki gaan wij ons process vastleggen van hoe wij onze Movie Matching website maken.
 
 Ons team bestaat uit Julius, Lam, Susan en Mats. We hebben ook een simpele taak verdeling gemaakt waar we ons graag aan willen houden, maar uiteraard zullen we elkaar ook helpen op andere gebieden als er iets niet lukt of waar meerdere mensen voor nodig zijn.
@@ -13,7 +12,6 @@ Susan: Frontend (Teamleider)
 
 ## Week 1
 ### Brainstormen van onderwerp
-
 Wij zijn begonnen met het brainstormen van ideeën door allemaal individueel onze eigen onderwerpen te noteren. Vervolgens zijn wij aan de hand van de resultaten op het onderwerp "Films" gekomen.
 <img width="881" alt="Screenshot 2025-02-28 at 16 08 40" src="https://github.com/user-attachments/assets/f1126a5f-e0ba-4ab6-9086-1fbee2c96f18" />
 
@@ -21,9 +19,15 @@ Wij zijn begonnen met het brainstormen van ideeën door allemaal individueel onz
 “Movie Matching” is een website waarop gebruikers gepersonaliseerde aanbevelingen van films kunnen krijgen om ze te ondersteunen bij het kiezen van een film. Daarnaast kunnen gebruikers door het toevoegen van vrienden verschillende aanbevelingen krijgen gebaseerd op beide de gebruikers’ voorkeur. Komt er binnenkort een film uit? Dan stuurt “Movie Matching” een notificatie naar iedereen die er mogelijk interesse in zou hebben en kunnen deze mensen gemakkelijk via de site een datum kiezen om de film te kijken.
 
 ###  Eerste code
-
 Nu we ons idee hebben, gaan we al meteen een VScode bestand aanmaken met alle benodigde onderdelen. Denk dan bijvoorbeeld aan MongoDB, Express en EJS. Ook gebruiken we alvast wat code die we eerder hebben gemaakt om zo een redelijke basis neer te leggen. We hebben de MongoDB werkend gekregen zodat je nu een account kan maken, en in kan loggen. Ook krijg je meteen een berichtje te zien met je eigen gebruikersnaam. Ook is er gelet op error codes.
 
 ### Doelgroep
+Ons concept zal voornamelijk gericht zijn op bioscoop bezoekers. De website is bedoeld om gebuikers een makkelijke manier te geven nieuwe films te vinden om samen met andere geïnteresseerde vrienden te kijken.
 
-We gaan ons concept vooral baseren op studenten/jongvolwassenen. Dit doen we omdat deze doelgroep veel films kijkt en met vrienden leuke dingen willen doen.
+### Job Stories
+- Wanneer de gebruiker een account maakt, wil hij films en genres kunnen selecteren en bijwerken om een gepersonaliseerde aanbeveling te krijgen.
+- Wanneer de gebruiker een film zoekt om te kijken, wil hij snel aan de hand van enkele filters een kleine selectie aan films aanbevolen krijgen om zonder veel tijd te besteden een film kan kiezen.
+- Wanneer een nieuwe film uitgebracht wordt, wil de gebruiker een melding krijgen als de film hem mogelijk zou interesseren om op de hoogte te blijven van de nieuwste releases.
+- Wanneer de gebruiker een nieuwe film aanbevolen krijgt, wil hij vroegtijdig een overzicht krijgen van vrienden die ook geïnteresseerd zijn in de film om op tijd een datum te kunnen afspreken de film te gaan kijken.
+- Wanneer de gebruiker een film heeft gezien, wil hij deze film kunnen beoordelen om een nauwkeurigere aanbeveling te krijgen.
+(- Wanneer de gebruiker de site bezoekt, wil hij een statistiek zien van al zijn bekeken films om bij te houden wat hij allemaal al heeft bekeken.)
