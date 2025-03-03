@@ -18,9 +18,6 @@ Wij zijn begonnen met het brainstormen van ideeën door allemaal individueel onz
 ### Concept
 “Movie Matching” is een website waarop gebruikers gepersonaliseerde aanbevelingen van films kunnen krijgen om ze te ondersteunen bij het kiezen van een film. Daarnaast kunnen gebruikers door het toevoegen van vrienden verschillende aanbevelingen krijgen gebaseerd op beide de gebruikers’ voorkeur. Komt er binnenkort een film uit? Dan stuurt “Movie Matching” een notificatie naar iedereen die er mogelijk interesse in zou hebben en kunnen deze mensen gemakkelijk via de site een datum kiezen om de film te kijken.
 
-###  Eerste code
-Nu we ons idee hebben, gaan we al meteen een VScode bestand aanmaken met alle benodigde onderdelen. Denk dan bijvoorbeeld aan MongoDB, Express en EJS. Ook gebruiken we alvast wat code die we eerder hebben gemaakt om zo een redelijke basis neer te leggen. We hebben de MongoDB werkend gekregen zodat je nu een account kan maken, en in kan loggen. Ook krijg je meteen een berichtje te zien met je eigen gebruikersnaam. Ook is er gelet op error codes.
-
 ### Doelgroep
 Ons concept zal voornamelijk gericht zijn op bioscoop bezoekers. De website is bedoeld om gebuikers een makkelijke manier te geven nieuwe films te vinden om samen met andere geïnteresseerde vrienden te kijken.
 
@@ -31,3 +28,6 @@ Ons concept zal voornamelijk gericht zijn op bioscoop bezoekers. De website is b
 - Wanneer de gebruiker een nieuwe film aanbevolen krijgt, wil hij vroegtijdig een overzicht krijgen van vrienden die ook geïnteresseerd zijn in de film om op tijd een datum te kunnen afspreken de film te gaan kijken.
 - Wanneer de gebruiker een film heeft gezien, wil hij deze film kunnen beoordelen om een nauwkeurigere aanbeveling te krijgen.
 - (Wanneer de gebruiker de site bezoekt, wil hij een statistiek zien van al zijn bekeken films om bij te houden wat hij allemaal al heeft bekeken.)
+
+###  Eerste code
+Nu we ons idee hebben, gaan we al meteen een VScode bestand aanmaken met alle benodigde onderdelen. Denk dan bijvoorbeeld aan MongoDB, Express en EJS. Ook gebruiken we alvast wat code die we eerder hebben gemaakt om zo een redelijke basis neer te leggen. We hebben de MongoDB werkend gekregen zodat je nu een account kan maken, en in kan loggen. Ook krijg je meteen een berichtje te zien met je eigen gebruikersnaam. Ook is er gelet op error codes.
