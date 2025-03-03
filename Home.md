@@ -30,4 +30,4 @@ Ons concept zal voornamelijk gericht zijn op bioscoop bezoekers. De website is b
 - Wanneer een nieuwe film uitgebracht wordt, wil de gebruiker een melding krijgen als de film hem mogelijk zou interesseren om op de hoogte te blijven van de nieuwste releases.
 - Wanneer de gebruiker een nieuwe film aanbevolen krijgt, wil hij vroegtijdig een overzicht krijgen van vrienden die ook geïnteresseerd zijn in de film om op tijd een datum te kunnen afspreken de film te gaan kijken.
 - Wanneer de gebruiker een film heeft gezien, wil hij deze film kunnen beoordelen om een nauwkeurigere aanbeveling te krijgen.
-(- Wanneer de gebruiker de site bezoekt, wil hij een statistiek zien van al zijn bekeken films om bij te houden wat hij allemaal al heeft bekeken.)
+- (Wanneer de gebruiker de site bezoekt, wil hij een statistiek zien van al zijn bekeken films om bij te houden wat hij allemaal al heeft bekeken.)
