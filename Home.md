@@ -57,3 +57,4 @@ In week 2 is Julius vooral aan de slag gegaan met het opzetten van ESLint, en me
 
 Mats heeft ondertussen gewerkt aan de detailpagina en de nav-bar boilerplates. Op de detailpagina komt te staan welke film het is, additionele informatie over de film zelf en welke acteurs hierin spelen. Dit ziet er op dit moment zo uit:
 <img width="1728" alt="Screenshot 2025-03-06 at 23 27 03" src="https://github.com/user-attachments/assets/daefec19-86f7-4472-96cd-aa2b210b358a" />
+Dit is uiteraard nog niet helemaal uitgewerkt, maar het zou een goed beeld moeten geven van ons idee.
