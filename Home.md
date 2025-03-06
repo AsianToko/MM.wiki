@@ -32,6 +32,18 @@ Ons concept zal voornamelijk gericht zijn op bioscoop bezoekers. De website is b
 ### Wireframes
 Nadat wij het concept hebben uitgewerkt zijn wij begonnen aan het ontwerpen van de website in Figma. Wij hebben wireframes gemaakt voor de belangrijkste pagina's en functionaliteiten om wat richtlijnen te creëren waaraan wij ons kunnen houden tijdens de start van het coderen. (zie onderstaande afbeeldingen).
 
+### Coding Standards
+We hebben als team natuurlijk een aantal coding standards. We hebben als team samen gekeken naar wat wij makkelijk vinden.
+We gebruiken de 'Prettier code formatter' extension op VScode. Hierin zijn er al een aantal dingen geregeld. 
+
+We hebben een line limit van 80. Zo hebben we geen eindeloos lange zinnen.
+Prettier voegt automatisch een punt comma toe aan het einde van de zin.
+Onze tab width neemt automatisch 2 spaces in beslag.
+
+Verder hebben we besloten dat wanneer je een div aanmaakt, deze altijd in het engels is. Hierdoor is er een makkelijke consistentie in de code.
+
+Bij ingewikkelde code voegen we altijd comments toe om extra uitleg te geven aan onze mede-codeerders.
+
 ###  Eerste code
 Nu we ons idee hebben, gaan we al meteen een VScode bestand aanmaken met alle benodigde onderdelen. Denk dan bijvoorbeeld aan MongoDB, Express en EJS. Ook gebruiken we alvast wat code die we eerder hebben gemaakt om zo een redelijke basis neer te leggen. We hebben de MongoDB werkend gekregen zodat je nu een account kan maken, en in kan loggen. Ook krijg je meteen een berichtje te zien met je eigen gebruikersnaam. Ook is er gelet op error codes.
 
