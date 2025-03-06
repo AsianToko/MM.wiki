@@ -42,7 +42,11 @@ Onze tab width neemt automatisch 2 spaces in beslag.
 
 Verder hebben we besloten dat wanneer je een div aanmaakt, deze altijd in het engels is. Hierdoor is er een makkelijke consistentie in de code.
 
-Bij ingewikkelde code voegen we altijd comments toe om extra uitleg te geven aan onze mede-codeerders.
+Bij ingewikkelde code voegen we altijd comments toe om extra uitleg te geven aan onze mede-codeerders. Ook leg je de basisfunctie uit van de verschillende functies in JavaScript.
+
+Alle bestanden die je toevoegt hebben een logische naam.
+
+De mappenstructuur is hetzelfde als hoe we dat in de lessen hebben geleerd.
 
 ###  Eerste code
 Nu we ons idee hebben, gaan we al meteen een VScode bestand aanmaken met alle benodigde onderdelen. Denk dan bijvoorbeeld aan MongoDB, Express en EJS. Ook gebruiken we alvast wat code die we eerder hebben gemaakt om zo een redelijke basis neer te leggen. We hebben de MongoDB werkend gekregen zodat je nu een account kan maken, en in kan loggen. Ook krijg je meteen een berichtje te zien met je eigen gebruikersnaam. Ook is er gelet op error codes.
