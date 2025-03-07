@@ -5,3 +5,6 @@ In de eerste week ben ik vooral bezig geweest met het onderzoeken wat voor visue
 
 ## Competentie B. Verbeelden en conceptualiseren
 Ik ben deze week bezig geweest met het vaststellen van de gebruikerseisen om deze in de wiki pagina te zetten. Ik heb gekeken naar wie nou precies de website zou gebruiken en wat deze gebruikers het liefst willen hebben wat betreft verschillende functionaliteiten.
+
+## To do
+Ik wil komende week nog de belangen van de gebruiker proberen te valideren en daarmee concluderen of de gemaakte ontwerpkeuzes verder uitgewerkt kunnen worden. Daarnaast wil ik de homepagina verder uitwerken aan de hand van de schermschetsen en de image carousel werkend te krijgen met de API.
