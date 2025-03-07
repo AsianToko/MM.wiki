@@ -1,4 +1,7 @@
 verslag van lam
-# Week 1
+# Week 1/2
 ## Competentie A. Oriënteren en begrijpen
-In de eerste week ben ik vooral bezig geweest met het opstellen van de product- en gebruikerseisen. Ik heb de doelgroep uitgewerkt en enkele job stories en gebruikerseisen vastgesteld.
+In de eerste week ben ik vooral bezig geweest met het onderzoeken wat voor visuele en interactieve elementen er op de website moeten komen samen met de rest van het team. Ik heb gewerkt aan het bedenken van verschillende ontwerpen voor de hoofdfunctionaliteiten en heb al een start gemaakt aan het maken van de homepagina.
+
+## Competentie B. Verbeelden en conceptualiseren
+Ik ben deze week bezig geweest met het vaststellen van de gebruikerseisen om deze in de wiki pagina te zetten. Ik heb gekeken naar wie nou precies de website zou gebruiken en wat deze gebruikers het liefst willen hebben wat betreft verschillende functionaliteiten.
