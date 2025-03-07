@@ -19,7 +19,14 @@ Wij zijn begonnen met het brainstormen van ideeën door allemaal individueel onz
 “Movie Matching” is een website waarop gebruikers gepersonaliseerde aanbevelingen van films kunnen krijgen om ze te ondersteunen bij het kiezen van een film. Daarnaast kunnen gebruikers door het toevoegen van vrienden verschillende aanbevelingen krijgen gebaseerd op beide de gebruikers’ voorkeur. Komt er binnenkort een film uit? Dan stuurt “Movie Matching” een notificatie naar iedereen die er mogelijk interesse in zou hebben en kunnen deze mensen gemakkelijk via de site een datum kiezen om de film te kijken.
 
 ### Doelgroep
-Ons concept zal voornamelijk gericht zijn op bioscoop bezoekers. De website is bedoeld om gebuikers een makkelijke manier te geven nieuwe films te vinden om samen met andere geïnteresseerde vrienden te kijken.
+Ons concept zal voornamelijk gericht zijn op bioscoop bezoekers, met nadruk op mensen die samen met vrienden naar de bioscoop willen gaan. De website is bedoeld om gebuikers een makkelijke manier te geven nieuwe films te vinden om samen met andere geïnteresseerde vrienden te kijken.
+
+### gebruikerseisen
+- Aanbevelingen krijgen gebasseerd op zijn eigen voorkeuren.
+- Voorkeuren snel kunnen bijwerken.
+- Met vrienden een datum kunnen afspreken om de film te bekijken.
+- Beknopte samenvattingen krijgen van de voorgestelde films.
+- Films opslaan op een 'want to watch' lijst.
 
 ### Job Stories
 - Wanneer de gebruiker een account maakt, wil hij films en genres kunnen selecteren en bijwerken om een gepersonaliseerde aanbeveling te krijgen.
