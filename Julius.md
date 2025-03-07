@@ -1,1 +1,1 @@
-Verslag van Julius
+#Competentie A. Oriënteren en begrijpen
