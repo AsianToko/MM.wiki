@@ -1,1 +1,0 @@
-Dit is mijn wiki, hier sschrijf ik over mijn competenties en hoe ik die heb bijgehouden.
