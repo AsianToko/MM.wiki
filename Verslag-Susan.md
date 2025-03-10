@@ -1,1 +1,0 @@
-Dit is mijn wiki, hier deel ik mijn competenties
