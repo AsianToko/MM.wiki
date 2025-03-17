@@ -30,9 +30,8 @@ Bij ingewikkelde code voegen we altijd comments toe om extra uitleg te geven aan
 Alle bestanden die je toevoegt hebben een logische naam die herkenbaar is voor iedereen.
 
 De mappenstructuur is hetzelfde als hoe we dat in de lessen hebben geleerd.
-<img width="173" alt="Screenshot 2025-03-17 at 12 45 27" src="https://github.com/user-attachments/assets/78689d0e-e021-40f4-abd2-0226aa0bd238" />
 
-
+<img width="173" alt="Screenshot 2025-03-17 at 12 45 27" src="https://github.com/user-attachments/assets/ed454d4a-d452-40fa-8725-fb5c47fb6d95" />
 
 
 ## Brainstormen van onderwerp
