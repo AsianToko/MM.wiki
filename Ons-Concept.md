@@ -1,1 +1,2 @@
-hoi
+# Concept
+“Movie Matching” is een website waarop gebruikers gepersonaliseerde aanbevelingen van films kunnen krijgen om ze te ondersteunen bij het kiezen van een film. Daarnaast kunnen gebruikers door het toevoegen van vrienden verschillende aanbevelingen krijgen gebaseerd op beide de gebruikers’ voorkeur. Komt er binnenkort een film uit? Dan stuurt “Movie Matching” een notificatie naar iedereen die er mogelijk interesse in zou hebben en kunnen deze mensen gemakkelijk via de site een datum kiezen om de film te kijken.
