@@ -10,30 +10,6 @@ Julius: Backend,
 Lam: Back & frontend,
 Susan: Frontend (Teamleider)
 
-## Coding Standards
-We hebben als team natuurlijk een aantal coding standards. We hebben als team samen gekeken naar wat wij makkelijk vinden.
-
-### Formatter
-We gebruiken de 'Prettier code formatter' extension op VScode. Hierin zijn er al een aantal dingen geregeld. 
-
-We hebben een line limit van 80. Zo hebben we geen eindeloos lange zinnen.
-Prettier voegt automatisch een punt comma toe aan het einde van de zin.
-Onze tab width neemt automatisch 2 spaces in beslag.
-
-### Classes en ID's
-Verder hebben we besloten dat wanneer je een class of ID aanmaakt, deze altijd in het engels is. Hierdoor is er een makkelijke consistentie in de code.
-
-### Comments
-Bij ingewikkelde code voegen we altijd comments toe om extra uitleg te geven aan onze mede-codeerders. Bij een blok code zet je de comment erboven, bij een enkele regel code zet je (als dit past) de comment ernaast.
-
-### Mappen en bestanden
-Alle bestanden die je toevoegt hebben een logische naam die herkenbaar is voor iedereen.
-
-De mappenstructuur is hetzelfde als hoe we dat in de lessen hebben geleerd.
-
-<img width="173" alt="Screenshot 2025-03-17 at 12 45 27" src="https://github.com/user-attachments/assets/ed454d4a-d452-40fa-8725-fb5c47fb6d95" />
-
-
 ## Brainstormen van onderwerp
 Wij zijn begonnen met het brainstormen van ideeën door allemaal individueel onze eigen onderwerpen te noteren. Vervolgens zijn wij aan de hand van de resultaten op het onderwerp "Films" gekomen.
 <img width="881" alt="Screenshot 2025-02-28 at 16 08 40" src="https://github.com/user-attachments/assets/f1126a5f-e0ba-4ab6-9086-1fbee2c96f18" />
