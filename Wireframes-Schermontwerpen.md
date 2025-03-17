@@ -1,1 +1,2 @@
-hoi
+# Wireframes
+Nadat wij het concept hebben uitgewerkt zijn wij begonnen aan het ontwerpen van de website in Figma. Wij hebben wireframes gemaakt voor de belangrijkste pagina's en functionaliteiten om wat richtlijnen te creëren waaraan wij ons kunnen houden tijdens de start van het coderen. (zie onderstaande afbeeldingen).
