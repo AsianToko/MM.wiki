@@ -8,3 +8,5 @@ Ik ben deze week bezig geweest met het vaststellen van de gebruikerseisen om dez
 
 ## To do week 3
 Ik wil komende week nog de belangen van de gebruiker proberen te valideren en daarmee concluderen of de gemaakte ontwerpkeuzes verder uitgewerkt kunnen worden. Daarnaast wil ik de homepagina verder uitwerken aan de hand van de schermschetsen en de image carousel werkend te krijgen met de API.
+
+API werkt en image carousel werkt!!
