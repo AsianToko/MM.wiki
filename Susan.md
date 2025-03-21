@@ -6,6 +6,7 @@ Ik had gekozen om de visuele kant op te gaan en alle taken wat te maken heeft me
 # Competentie B. Verbeelden en conceptualiseren
 Voor de competentie B heb ik de lo-fi (wireframes) gemaakt en de me-fi (figma).
 Ook heb ik research gedaan en inspiratie opgedaan voor de kleurenpalette en de logo en wat voor stijl we willen geven met ons matching website (moodboard).
+Ik heb interview vragen samengesteld om ons gebruikerervaring te optimaliseren, de interview komt er nog aan.
 
 # Competentie C. Prototypen en uitwerken
 In week 3 ben ik begonnen met mijn taak als front-end'er wat ik in ons website kon verwerken.
