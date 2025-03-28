@@ -1,10 +1,11 @@
 # Verslag Mats
-Hoi! Dit is mijn verslag voor Project Tech. Hierin laat ik zien wat ik heb gedaan, en welke keuzes ik heb gemaakt. 
+Hoi! Dit is mijn verslag voor Project Tech. Hierin laat ik zien wat ik heb gedaan, en welke keuzes ik heb gemaakt. Het is de eerste keer dat ik met databases en eigenlijk iets in de backend ga werken. In de eerste weken leren we vooral over de theorie en doen we praktische opdrachten om deze theorie toe te passen. De uitdaging wordt natuurlijk om dit toe te passen op ons eigen project, maar dat maakt het natuurlijk juist leuk! 
+
 ## Competentie A. Oriënteren en begrijpen
 
 In week 1 van de samenwerking hebben we met elkaar afgesproken wie wat gaat doen. Zo heb ik ervoor gekozen om zowel front, als backend te doen. In deze eerste weken heb ik dus ook een basis layout gemaakt in HTML en CSS met verschillende placeholders om zo gemakkelijk later onze content erin kunnen zetten. Ook heb ik gewerkt met EJS. Ik heb verschillende tutorials en artikels bekeken en gelezen om dit zo goed mogelijk te kunnen doen. Hierbij heb ik natuurljk ook gekeken hoe vergelijkbare sites dit hebben aangepakt en hier wat onderzoek naar gedaan, en dit toegepast in mijn eerste template. Deze kan uiteraard nog veranderen naarmate onze front-ender een compleet design klaar heeft, en wanneer we het er over eens zijn. 
 
-Julius en ik zijn samen aan de slag gegaan met het maken en opzetten van de database. Hierbij hebben we veel verschillende bronnen moeten raadplegen om dit goed werkend te krijgen, maar dit is ons uiteindelijk wel goed gelukt. We zijn tijdens dit process natuurlijk ook een paar keer vastgelopen, maar dit konden we vaak oplossen door vragen te stellen aan mede-studenten en door gebruik te maken van AI (al werkt dit nog niet perfect). 
+Julius en ik zijn samen aan de slag gegaan met het maken en opzetten van de database met MongoDB. Hierbij hebben we veel verschillende bronnen moeten raadplegen om dit goed werkend te krijgen, maar dit is ons uiteindelijk wel goed gelukt. We zijn tijdens dit process natuurlijk ook een paar keer vastgelopen, maar dit konden we vaak oplossen door vragen te stellen aan mede-studenten en door gebruik te maken van AI (al werkt dit nog niet perfect). Dit was mijn eerste keer dat ik met een database aan de slag ging, en het was best wel veel om alles in een keer te snappen. Ik vond het wel cool om te zien hoe we na het maken van een snelle inlog pagina
 
 
 ## Competentie B. Verbeelden en conceptualiseren
