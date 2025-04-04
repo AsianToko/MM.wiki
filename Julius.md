@@ -23,4 +23,4 @@ we kwamen er toen ook achter dat je in een .env bestand een secret moet hebben n
 # Conceptualiseren en verbeelden
 
 ## conceptontwikkeling
-Samen met het team zijn we gaan brainstormen over hoe we ons project wilde gaan maken. ik kwam met het idee om een sort IMDB temaken met als hoofdoel mensen te kopellen aan films die ze waarschijnlijk leuk zouden vinden aan de hand van wat de gebruiker heeft aangevenen welke genre leuk lijkt.
+Samen met het team zijn we gaan brainstormen over hoe we ons project wilde gaan maken. ik kwam met het idee om een sort IMDB temaken met als hoofdoel mensen te kopellen aan films die ze waarschijnlijk leuk zouden vinden aan de hand van wat de gebruiker heeft aangevenen welke genre leuk lijkt. toen we hadden bestloten om met mijn idee verder tegaan hebben we de keuze gemaakt om het prototypen movie matchen te noemen
