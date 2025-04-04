@@ -24,3 +24,17 @@ we kwamen er toen ook achter dat je in een .env bestand een secret moet hebben n
 
 ## conceptontwikkeling
 Samen met het team zijn we gaan brainstormen over hoe we ons project wilde gaan maken. ik kwam met het idee om een sort IMDB temaken met als hoofdoel mensen te kopellen aan films die ze waarschijnlijk leuk zouden vinden aan de hand van wat de gebruiker heeft aangevenen welke genre leuk lijkt. toen we hadden bestloten om met mijn idee verder tegaan hebben we de keuze gemaakt om het prototypen movie matchen te noemen
+
+
+
+# Prototyping
+
+## API
+
+Ik ben met mats gaan kijken hoe we de populairste films kunnen zien op ons ejs template dit lukte eerst niet want we wisten niet hoe we de api moesten aan spreken er was wel documentatie beschikbaar voor de api maar die was niet altijd duidelijk dus hebben we gevraagd aan chatgpt hoe we het zouden moeten aanspreken 
+![image](https://github.com/user-attachments/assets/f3f03d9b-54b5-45f1-bec7-62fee2ffe6e3)
+
+toen kregen we dit als voorbeeld waarna we het ietsjes beter begrepen en hebben we ons ejs template aangepast zodat we de films konden zien
+![image](https://github.com/user-attachments/assets/08372f9a-541d-45e7-bb73-f397c40dfa07)
+
+
