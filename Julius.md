@@ -37,4 +37,6 @@ Ik ben met mats gaan kijken hoe we de populairste films kunnen zien op ons ejs t
 toen kregen we dit als voorbeeld waarna we het ietsjes beter begrepen en hebben we ons ejs template aangepast zodat we de films konden zien
 ![image](https://github.com/user-attachments/assets/08372f9a-541d-45e7-bb73-f397c40dfa07)
 
+dit hebben we toen ook gedaan voor de detail pagina maar daar wilden we ook dat je de cast kon zien dit was toch wat moeilijker dan gedacht want we wilde ook dat je een foto kon zien van de acteur dus hebben we aan chatgpt gevraagd hoe we dit moesten doen.
+
 
