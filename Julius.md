@@ -16,6 +16,7 @@ Om ervoor te zorgen dat de wachtwoorden van de gebruikers veilig zouden zijn heb
 ### Sessions
 voor de sessions ben ik samen met Mats gaan kijken hoe we dit moeten doen toen kwamen we bij de documentatie van express sessions.
 we kwamen er toen ook achter dat je in een .env bestand een secret moet hebben nadat dit gedaan was ben ik met Mats aan de slag geweest om wat we in de les hebben geleerd toe tepassen nadat we de code hadden toegevoegd aan ons server.js bestand zijn gaan kijken of het werkte dit hebben we gedaan door inloggen met een account dan weer uitloggen en dan weer inloggen
+
 ![image](https://github.com/user-attachments/assets/abde4d3f-1fac-4f9d-bd55-09c059f9d487) 
 
 
