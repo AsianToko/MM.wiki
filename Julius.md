@@ -39,4 +39,15 @@ toen kregen we dit als voorbeeld waarna we het ietsjes beter begrepen en hebben 
 
 dit hebben we toen ook gedaan voor de detail pagina maar daar wilden we ook dat je de cast kon zien dit was toch wat moeilijker dan gedacht want we wilde ook dat je een foto kon zien van de acteur dus hebben we aan chatgpt gevraagd hoe we dit moesten doen.
 
+## routes
+
+### film opslaan
+we wilden graag dat je films kon opslaan op je account. Dit heb ik samen met mats gedaan. We hebben gebruik gemaakt van post hierdoor werd de film opgeslagen op je account hierdoor werden je films ook opgeslagen in de database dus als je zou uitloggen en dan weer zou inloggen zou je weer je opgelagen films moeten kunnen zien. de opgeslagen films werden in een array gestopt.
+![image](https://github.com/user-attachments/assets/e3b7f8d5-5e66-46cd-b3c5-75cba83211f8)
+
+ook hebben we een error toegevoegd om er voor te zorgen dat als je niet ingelogd bent en een film wilt opslaan je een error krijgt die zegt dat je ingelogd moet zijn om een film te kunnen opslaan.
+![image](https://github.com/user-attachments/assets/96e67412-7c25-41be-9f18-73dae72cbf0e)
+
+
+
 
