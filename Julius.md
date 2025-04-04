@@ -10,5 +10,16 @@ tijdens de eerste paar weken ben ik veel gaan onderzoeken gedaan. Het eerst ben 
 voor me technische analyze heb ik onderzoek gedaan naar welke api het beste zou zijn voor ons project ik kreeg toen de tip van een vriend om de api van The movie database te gebruiken omdat deze veel lijkt op de api van IMDB het enige verschil is dat hij gratis is. Daarna ben ik door de documentatie gegaan van de api om te zien wat je allemaal zou kunnen doen met de api toen dit gedaan was ben ik samen met Mats gaan testen of we de api konden aanspreken. toen dit werkte ben ik een functie gaan schrijven samen met een vriend om de api aantekunnen spreken en dat we niet alles in ons server.js bestand zouden hebben. 
 
 ### Bcrypt
-Om ervoor te zorgen dat de wachtwoorden van de gebruikers veilig zouden zijn heb ik bcrypt toegevoegd en wat salting voor extra beveileging hierdoor kan je niet meer het wachtwoord zien van de gebruiker alleen een Hash om te testen of dit goed werkte heb ik samen met Mats een form gemaakt waarin je een account zou kunnen aanmaken daaruit kwam dat het goed werkte want je kon niet meer het wachtwoord zien
+Om ervoor te zorgen dat de wachtwoorden van de gebruikers veilig zouden zijn heb ik bcrypt toegevoegd en wat salting voor extra beveileging hierdoor kan je niet meer het wachtwoord zien van de gebruiker alleen een Hash om te testen of dit goed werkte heb ik samen met Mats een form gemaakt waarin je een account zou kunnen aanmaken daaruit kwam dat het goed werkte want je kon niet meer het wachtwoord zien vanuit de database.
 ![image](https://github.com/user-attachments/assets/c8d80ae8-d2d8-4d81-9f36-c36ee86ca550)
+
+### Sessions
+voor de sessions ben ik samen met Mats gaan kijken hoe we dit moeten doen toen kwamen we bij de documentatie van express sessions.
+we kwamen er toen ook achter dat je in een .env bestand een secret nadat dit gedaan was ben ik met Mats aan de slag geweest om wat we in de les hebben geleerd toe tepassen nadat we de code hadden toegevoegd aan ons server.js bestand zijn gaan kijken of het werkte dit hebben we gedaan door inloggen met een account dan weer uitloggen en dan weer inloggen
+![image](https://github.com/user-attachments/assets/abde4d3f-1fac-4f9d-bd55-09c059f9d487) 
+
+
+# Conceptualiseren en verbeelden
+
+## conceptontwikkeling
+Samen met het team zijn we gaan brainstormen over hoe we ons project wilde gaan maken. ik kwam met het idee om een sort IMDB temaken met als hoofdoel mensen te kopellen aan films die ze waarschijnlijk leuk zouden vinden aan de hand van wat de gebruiker heeft aangevenen welke genre leuk lijkt.
