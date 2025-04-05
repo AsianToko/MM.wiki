@@ -47,6 +47,11 @@ ook hebben we een error toegevoegd om er voor te zorgen dat als je niet ingelogd
 ![image](https://github.com/user-attachments/assets/96e67412-7c25-41be-9f18-73dae72cbf0e)
 
 
+## readme
+
+Aan het eind van het project ben ik de readme gaan opzetten in de readme wilde we hebben hoe je zelf het project zou kunnen installeren om er verder aan te werken ook wilde we ons toekomst plannen er in hebben zodat mensen weten welke richting we op wilde gaan en daar misschien mee aan de slag konden.
+
+
 
 
 
