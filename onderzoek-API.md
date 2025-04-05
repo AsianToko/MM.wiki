@@ -1,0 +1,3 @@
+# Onderzoek API the movie data base
+voor het zoeken naar de api zijn we het internet afgegaan om te kijken wat voor api's er zijn toen kwamen we op de IMDB api maar die was betaald dus konden we die niet gebruiken toen kregen we de tip om naar de api van the movie database te kijken(https://www.themoviedb.org/) dit had alles wat we nodig hadden en een documentatie waarin al handige stukjes code in zit die we makkelijk konden gebruiken. toen zijn we gaan kijken naar apps of websites die het ongeveer het zelfde doen daar waren er wel veel van alleen dan kreeg je vaak meteen heel veel films zien wat weer keuze stress geeft en er was ook niet echt code dat we zouden kunnen gebruiken als voorbeeld voor ons eigen project.
+
