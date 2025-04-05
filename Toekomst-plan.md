@@ -1,0 +1,1 @@
+Als we meer tijd zouden hebben dan wilde we dat je met elkaar bevriend zou kunnen worden en dat je dan samen een datum zou kunnen inplannen om naar de film te gaan of samen bij iemand thuis een film gaat kijken. Dit was helaas net niet haalbaar in de tijd die we hadden.
