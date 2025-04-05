@@ -53,6 +53,13 @@ Aan het eind van het project ben ik de readme gaan opzetten in de readme wilde w
 
 
 
+# evalueren
+
+Toen we een werkend prototypen hadden ben ik aan de slag gegaan met peer reviews om een nieuwe idee te krijgen en mogelijke dingen die niet vriendelijk zouden zijn uit het prototypen halen. uit de peer reviews kwam dat de website een bioscoop gevoel gaf wat goed aansluiten op ons idee. 
+wat we als feedback mee kregen was dat de films iets meer uit elkaar machten en dat de pijlen in de carusel een andere kleur moeten hebben zoals goudkleurig zodat ze beter opvallen ook hadden we niet een duidelijke manier om terug te gaan naar het overzicht van films vanuit de detail pagina.
+
+Toen dit gedaan was ben ik de veranderingen weer gaan testen met de zelfde mensen. Om te zien wat ze er nu van vinden daaruit kwam dat het er nu beter uitzag en ook een duidelijkere flow heeft.
+
 
 
 
