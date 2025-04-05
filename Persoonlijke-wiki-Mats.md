@@ -2,6 +2,7 @@ Hoi! Dit is mijn verslag voor Project Tech. Hierin laat ik zien wat ik heb gedaa
 
 # 1. Oriënteren en begrijpen
 ## Gebruikersbelangen
+Ik heb aan een aantal vrienden die binnen onze doelgroep passen gevraagd wat hun nodig zouden hebben bij een website zoals die van ons. Hieruit kwamen een aantal ideeën die we ook hebben uitgewerkt in onze job stories.
 
 ## Technische Analyse
 ### MongoDB
@@ -27,10 +28,15 @@ Nadat Julius onderzoek heeft gedaan naar de API, hebben we samen gekeken hoe we 
 
 # 2. Verbeelden en conceptualiseren
 ## Conceptontwikkeling
+We hebben gezamenlijk een brainstorm sessie gehouden waarin we onze vier persoonlijk favoriete onderwerpen opschreven, en deze daarna met elkaar hebben vergeleken. Er zat eigenlijk bij iedereen een onderwerp in die we allemaal leuk vonden, en dat was in dit geval films.
+<img width="881" alt="Screenshot 2025-02-28 at 16 08 40" src="https://github.com/user-attachments/assets/f1126a5f-e0ba-4ab6-9086-1fbee2c96f18" />
 
 ## Visueel Communiceren 
+Tijdens ons project heb ik mij bijna niet bezig gehouden met het maken van schermschetsen. Ik heb af en toe natuurlijk wel wat input gegeven over bepaalde kleuren, afmetingen of overall look & feel, maar ik had hier niet de leiding in.
 
 ## Stijlgids
+Ik heb voor ons project een stijlgids gemaakt waarin precies alle benodigde basis info in staat voor het maken van onze website. Zo heb ik het lettertype, verschillende lettergrootte en kleuren aangegeven met de juiste hex codes zodat dit niet fout kan gaan.
+![sijlgids-projecttech](https://github.com/user-attachments/assets/2993c64c-ee67-47a8-b10a-9a21b3432217)
 
 
 # 3. Prototypen
@@ -40,6 +46,8 @@ Ik heb mij tijdens dit project dus beziggehouden met zowel frontend als backend.
 In de frontend heb ik veel gewerkt met EJS. Ik heb de templates voor de footer en de header gemaakt, en de detailpagina volledig uitgewerk. In de header heb ik een werkende zoekbalk en linkjes naar de inlog/registreer pagina en naar de homepagina.
 De werkende zoekbalk was nog best ingewikkeld om werkend te krijgen met onze API. Daarom heb ik hulp gevraagd aan Chatgpt om mij hier bij te helpen. Ik heb een apart .js bestand aangemaakt speciaal voor de search functie, zodat dit wat overzichtelijker is.
 <img width="493" alt="Screenshot 2025-04-04 at 14 28 00" src="https://github.com/user-attachments/assets/0e601278-b89d-4d58-93cf-e49996dda002" />
+<img width="1684" alt="Screenshot 2025-04-05 at 23 05 30" src="https://github.com/user-attachments/assets/2d208519-d27f-4dd5-aaf9-2fce95eaf1ca" />
+
 
 Inlog/account aanmaken scherm met css
 
