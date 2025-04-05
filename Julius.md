@@ -66,5 +66,12 @@ Toen dit gedaan was ben ik de veranderingen weer gaan testen met de zelfde mense
 In het begin van het project hebben we afgesproken dat we duidelijk zouden comuniceren met elkaar waar iedereen nu mee bezig is zo word er niet dubbel gewerkt een iets. Als iets af is dan stuurde we een appje in de groeps app om te laten weten dat het af was en gemerged kon worden met de main branch als het gemerged was dan werd dit ook gezegd en als er merge conflicts waren die aandacht nodig hebben word dit ook gezegd. voor mij was dit een fijna manier want je maakte niet onnodig veel dingen aan en iedereen wist wel wat die moest doen.
 
 
+## Verslaglegging
+
+dit was voor mij best moeilijk want ik zat helemaal in de code en vergat vaak dat ik ook nog aan de wiki moet werken dit is in de laatste 2 weken wel iets verbeterd maar moest daardoor wel veel meer doen aan me wiki wat iets meer werk druk mee gaf
+
+# Professioneel ontwerpen
+
+
 
 
