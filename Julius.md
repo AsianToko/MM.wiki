@@ -60,6 +60,11 @@ wat we als feedback mee kregen was dat de films iets meer uit elkaar machten en 
 
 Toen dit gedaan was ben ik de veranderingen weer gaan testen met de zelfde mensen. Om te zien wat ze er nu van vinden daaruit kwam dat het er nu beter uitzag en ook een duidelijkere flow heeft.
 
+# Georganiseerd ontwerpen
+
+## Projectplanning
+In het begin van het project hebben we afgesproken dat we duidelijk zouden comuniceren met elkaar waar iedereen nu mee bezig is zo word er niet dubbel gewerkt een iets. Als iets af is dan stuurde we een appje in de groeps app om te laten weten dat het af was en gemerged kon worden met de main branch als het gemerged was dan werd dit ook gezegd en als er merge conflicts waren die aandacht nodig hebben word dit ook gezegd. voor mij was dit een fijna manier want je maakte niet onnodig veel dingen aan en iedereen wist wel wat die moest doen.
+
 
 
 
