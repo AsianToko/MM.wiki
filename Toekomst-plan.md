@@ -1,1 +1,3 @@
 Als we meer tijd zouden hebben dan wilde we dat je met elkaar bevriend zou kunnen worden en dat je dan samen een datum zou kunnen inplannen om naar de film te gaan of samen bij iemand thuis een film gaat kijken. Dit was helaas net niet haalbaar in de tijd die we hadden.
+
+Naast deze vrienden functie hadden we ook graag een 'stay up to date' functie gehad. Komt er binnenkort een film uit? Dan stuurt “Movie Matching” een notificatie naar iedereen die er mogelijk interesse in zou hebben en kunnen deze mensen gemakkelijk via de site een datum kiezen om de film te kijken.
