@@ -72,6 +72,17 @@ dit was voor mij best moeilijk want ik zat helemaal in de code en vergat vaak da
 
 # Professioneel ontwerpen
 
+## Zelfreflectie
+tijdens het project zijn we in teams van 4 aan de slag gegaan met code dit was niet nieuwe voor mij maar wel weer wennen aan github pushen en pullen. ik wist wat mijn rol was en ben daar goed mee bezig geweest er waren soms wel wat opstakels met merge conflicts maar die werden wel opgelost. als ik echt niet uitkwam met code dan heb ik dit gevraagd aan of vrienden die meer verstand ervan hebben of aan chatgpt chatgpt gaf vershillende resultaten soms had ik er echt wat aan en soms moest ik iets verder duiken met de prompts die ik gaf om echt het antwoord te krijgen die ik wilde. wel vind ik het jammer van me zelf dat ik zo laat ben begonnen met me wiki want dit gaf onnodige stress en werk druk wat niet zou hoeven
+
+## presenteren
+tijdens de feedback sessies heb ik mijn werk laten zien waar ik dan ook weer nuttige feedback op heb gekregen zo kreeg ik een beeld of ik in de juiste richting ging of dat ik een andere richting op moet kijken.
+
+
+# Vakkundig ontwerpen
+tijdens het project heb ik me bezig gehouden met veiligheid in de website. Hiervoor heb ik Bcrypt gebruikt en daaraan heb ik dan ook nog wat salting toegevoegd voor de extra beveiliging voor het aanmaken van een account ook.
+
+In de laatste week ben ik gaan kijken of er comments staan waar die nodig zijn zoals waar we chatgpt hebben gebruikt.
 
 
 
