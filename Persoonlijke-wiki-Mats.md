@@ -81,12 +81,8 @@ Ook heb ik me dus bezig gehouden met Multer om zo een profielfoto toe te kunnen 
 <img width="817" alt="Screenshot 2025-04-06 at 01 57 57" src="https://github.com/user-attachments/assets/afe75a8d-3bbd-44b9-811c-4f6e9be40408" />
 <img width="605" alt="Screenshot 2025-04-06 at 02 00 42" src="https://github.com/user-attachments/assets/02605b87-588a-48a6-be8c-6740913c61d2" />
 
-
-
 ## Documentatie
 Ik heb voor dit project niet aan de ReadMe gezeten, dus hier kan ik helaas niet veel over vertellen.
-
-We hebben als groepje een aantal coding standards opgesteld waar we ons aan moeten gaan houden. Dit hebben we gedaan zodat de code overal ongeveer hetzelfde in elkaar zit, ondanks dat dit misschien door iemand anders is geschreven. Zo gebruiken we bijvoorbeeld de 'Prettier: code formatter' om de code er als een geheel uit te laten zien. 
 
 # 4. Evalueren
 ## Productfeedback
@@ -94,22 +90,29 @@ Tijdens ons proces heb ik regelmatig samen met een andere teamgenoot gevraagd aa
 
 # 5. Samen Ontwerpen
 ## Feedback op teamrol
+Ik heb regelmatig aan mijn teamgenoten gevraagd wat ze van mij, en mijn werk vinden. Ik krijg vaak positieve reacties, en ze vinden het fijn dat ik bij zowel de backend, als bij de frontend. erg betrokken ben. Ik heb natuurlijk ook feedback aan mijn teamgenoten gegeven, waarin ik wel heb aangegeven dat het soms allemaal wat sneller, maar vooral actiever kan. Het was vaak erg rustig aan de tafel en er werd veel 'pauze' gehouden. Gelukkig werd hier ook echt naar geluisterd en is het in de loop van tijd echt beter geworden. Ook hebben we het er nog met elkaar over gehad dat het niet erg is om vragen te stellen en dat je er niet bang voor hoeft te zijn. We zijn er dus voor elkaar!
 
 ## Hulp Vragen
 Ik heb regelmatig de docenten om hulp gevraagd bij specifieke problemen waar mijn teamgenoten en ik tegenaan liepen. Vaak probeerde we eerst hulp te vragen aan medestudenten, maar als deze ons niet verder konden helpen vroegen we het vaak ook nog aan een AI zoals ChatGPT. Maar omdat ChatGPT niet altijd consistent is in zijn antwoorden moesten we dus soms vragen stellen aan de docenten. Deze hebben mij al een paar keer echt uit de problemen geholpen als ik echt ergens niet uitkwam. Als ik om hulp heb gevraagd krijg ik vaak ook een extra duidelijke uitleg over wat er fout is gegaan en hoe ik dit de volgende keer zelf kan proberen op te lossen.
 
 # 6.1 Georganiseerd Ontwerpen
 ## Projectplanning
+In ons project hebben we met issues gewerkt. Dit zorgde ervoor dat iedereen een duidelijk overzicht had in zijn of haar taken. Ik vond dit zelf heel prettig omdat je dan altijd op de hoogte was van wat iedereen aan het doen was. verder hebben we natuurlijk altijd gecommuniceerd via WhatsApp waarin we elkaar vragen konden stellen, maar ook aan konden geven wanneer we iets hadden gepushed of wanneer anderen iets moesten pullen. 
 
 ## Verslaglegging
+Als ik eerlijk ben zijn we als team niet sterk begonnen aan onze verslaglegging. We waren vaak te laks of te lui om de wiki meteen te updaten na een les bijvoorbeeld. Dit heeft er voor gezorgd dat we pas veel later alles moesten doen, waardoor dit eigenlijk een veel grotere taak werd dan nodig. Ik neem dit dus mee naar de volgende keer dat ik tussentijds een verslag moet maken, om dit zo snel mogelijk bij te werken omdat de stof dan ook nog vers in je hoofd zit.
 
 # 6.2 Professioneel Ontwerpen
 ## Zelfreflectie
 Het lastigste aan dit project vond ik toch het werken in teams (Al zou je denken dat de stof het aller moeilijkste zou zijn). Het was de eerste keer dat we op zo'n soort manier in een team aan het werk gingen en dat was vaak toch nog best ingewikkeld. We hadden wel verschillende afspraken gemaakt over dat iedereen werkt op zijn of haar eigen brach, maar dit bleek al snel lastiger dan gedacht. Als je iets aan het maken was wat kon conflicteren met iemands anders code, was het vaak lastig om dit makkelijk op te lossen. Gelukkig konden we dit wel vaak samen met elkaar oplossen zonder al te veel gedoe. Ook het communiceren wanneer je iets nieuws gedaan hebt en dat hebt gepushed was soms lastig. Het was wel eens dat je nog op een iets oudere code versie aan het werk was, en dat iemand een nieuwe versie had gepushed, waardoor je code weer door elkaar werd geschud. 
 
+Ik ben op technisch gebied wel erg vooruit gegaan. Ik heb in deze korte 9/10 weken veel meer geleerd voor mijn gevoel dan dat ik in een normaal blok leer, en daar ben ik ook wel trots op. Het was lastig om er in te komen, maar naarmate de weken zich vorderde kwam ik er steeds lekkerder in en kreeg ik echt de smaak te pakken. Ik heb tijdens dit project ook gebruik gemaakt van AI en ik heb hier wel een wisselvallige mening over. In verschillende situaties heeft het mij echt goed geholpen, zoals bij bugfixes o.i.d. Maar er zijn ook een aantal situaties geweest waarbij ik helemaal niks aan AI heb gehad. Maar dat hielp mij wel bij het vragen aan docenten of andere studenten. Die geven vaak een heel ander inzicht en leggen het vaak op een wat menselijkere manier uit, waardoor je ook echt makkelijker begrijpt waar het over gaat.
+
+Ik heb toch ook nog veel tijd gespendeerd aan het documenteren van bijvoorbeeld deze wiki. Ik vind documenteren altijd al een van de lastigere dingen van de vakken, omdat ik het lastig vind om precies te weten wat ik nou moet zeggen. Ik heb wel iets meer inzicht gekregen hierin dankzij dit vak, al blijft het toch altijd tricky.
+
 Ik heb het gevoel dat ik tijdens dit project toch best vaak 'de leiding' nam. Ik was vaak degene die samenvat wat er nog gedaan moet worden en hoe we dit volgens mij het beste kunnen aanpakken. Ook heb ik een aantal keer mijn team een beetje wakker moeten schudden om ze bezig te houden.
 
-Maar deze ervaringen hebben mij wel veel geleerd. Het komt natuurlijk veel voor dat samenwerken niet perfect verloopt en zo gaat het nou eenmaal, ook in de echte wereld. Ik kan dus mijn inzichten zeker wel goed gebruiken voor toekomstige projecten (niet alleen teamprojecten overigens).
+Maar deze ervaringen hebben mij wel veel geleerd. Het komt natuurlijk veel voor dat samenwerken niet perfect verloopt en zo gaat het nou eenmaal, ook in de echte wereld. Ik kan dus mijn inzichten zeker wel goed gebruiken voor toekomstige projecten en hier beter op inspelen (niet alleen teamprojecten overigens).
 
 
 ## Presenteren
@@ -119,3 +122,9 @@ Ook heb ik tijdens deze presentaties feedback gekregen over wat ik precies moest
 
 # 8.1 Vakkundig Ontwerpen
 ## Standaarden
+Ik heb tussentijds en aan het einde via Lighthouse nog een performance test gedaan, en deze kwam er eigenlijk best wel redelijk uit. We scoren op alle onderdelen meer dan 80%, waar ik erg tevreden mee ben.
+<img width="530" alt="Screenshot 2025-04-05 at 22 55 02" src="https://github.com/user-attachments/assets/1dc020e8-c135-4c66-99cb-f399298aa072" />
+
+Verder hebben we natuurlijk gewerkt met coding standards(deze kun je terugvinden in de teamwiki). Ik heb deze opgezet redelijk aan het begin van het project zodat het duidelijk was hoe alles gestructureerd moest worden, en aan welke regels iedereen zich moest houden.
+![Screenshot 2025-04-06 at 03 15 06](https://github.com/user-attachments/assets/603b0fd7-f968-4176-bb26-651444e05cac)
+
