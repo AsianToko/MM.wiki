@@ -90,6 +90,10 @@ Ik heb voor dit project niet aan de ReadMe gezeten, dus hier kan ik helaas niet 
 ## Productfeedback
 Tijdens ons proces heb ik regelmatig samen met een andere teamgenoot gevraagd aan verschillende mensen om ons heen wat ze van ons product vonden. We vroegen ze hierbij ook om eventuele tips die ze voor ons hebben. Zo hebben we best een aantal keer gehad dat we even net niet lekker wisten hoe iets gepositioneerd moest worden, dus vroegen we het aan mensen om ons heen. Deze gaven dan vaak een duidelijke voorkeur inclusief een onderbouwing voor deze voorkeur. Zodra de keuze door iemand was gemaakt, vroegen we aan andere mensen of ze het hier dan ook mee eens waren. Deze feedback namen we dan op in onze notities zodat we dit duidelijk voor ons hadden.
 
+Verder heb ik ook nog ons testplan gemaakt waarin we vragen en opdrachten hebben om zo onze website te evalueren a.d.h.v. andere testpersonen:
+![Screenshot 2025-04-06 at 22 07 40](https://github.com/user-attachments/assets/4aa1205e-9e79-4da7-a182-b44802747ff6)
+
+
 # 5. Samen Ontwerpen
 ## Feedback op teamrol
 Ik heb regelmatig aan mijn teamgenoten gevraagd wat ze van mij, en mijn werk vinden. Ik krijg vaak positieve reacties, en ze vinden het fijn dat ik bij zowel de backend, als bij de frontend. erg betrokken ben. Ik heb natuurlijk ook feedback aan mijn teamgenoten gegeven, waarin ik wel heb aangegeven dat het soms allemaal wat sneller, maar vooral actiever kan. Het was vaak erg rustig aan de tafel en er werd veel 'pauze' gehouden. Gelukkig werd hier ook echt naar geluisterd en is het in de loop van tijd echt beter geworden. Ook hebben we het er nog met elkaar over gehad dat het niet erg is om vragen te stellen en dat je er niet bang voor hoeft te zijn. We zijn er dus voor elkaar!
