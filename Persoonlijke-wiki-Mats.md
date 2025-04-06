@@ -8,7 +8,7 @@ Ik heb aan een aantal vrienden die binnen onze doelgroep passen gevraagd wat hun
 ### MongoDB
 Julius en ik zijn samen aan de slag gegaan met het maken en opzetten van de database met MongoDB. Hierbij hebben we veel verschillende bronnen moeten raadplegen om dit goed werkend te krijgen, zoals ChatGPT maar ook de documentatie op de MongoDB website zelf. Maar dit is ons uiteindelijk wel goed gelukt. We kunnen nu een inlog naam en wachtwoord opslaan in de database. We zijn tijdens dit process natuurlijk ook een paar keer vastgelopen, maar dit konden we vaak oplossen door vragen te stellen aan mede-studenten en door gebruik te maken van AI (al werkt dit nog niet perfect). Dit was mijn eerste keer dat ik met een database aan de slag ging, en het was best wel veel om alles in een keer te snappen.
 
-## Sessions
+### Sessions
 Samen met Julius heb ik gekeken naar hoe dit werkt. We hadden allereerst de documentatie van express sessions geraadpleegd.
 
 we kwamen er toen ook achter dat je in een .env bestand een secret moet hebben nadat dit gedaan was ben ik met Mats aan de slag geweest om wat we in de les hebben geleerd toe tepassen nadat we de code hadden toegevoegd aan ons server.js bestand zijn gaan kijken of het werkte dit hebben we gedaan door inloggen met een account dan weer uitloggen en dan weer inloggen
@@ -23,7 +23,6 @@ Dit is de code waarmee ik Multer werkend heb gekregen in de JavaScript, gemaakt 
 ### API
 Nadat Julius onderzoek heeft gedaan naar de API, hebben we samen gekeken hoe we dit konden implementeren en testen in onze site. Samen hebben Julius en ik een functie geschreven om zo de API aan te kunnen spreken. Dit hebben we in een los .js bestand gezet omdat dit anders erg druk werd in onze server.js. 
 <img width="1507" alt="Screenshot 2025-04-04 at 13 40 10" src="https://github.com/user-attachments/assets/c56af97e-48cb-43c4-a689-a3f9afe8588c" />
-
 
 
 # 2. Verbeelden en conceptualiseren
@@ -41,42 +40,63 @@ Ik heb voor ons project een stijlgids gemaakt waarin precies alle benodigde basi
 
 # 3. Prototypen
 ## Prototypeontwikkeling
-Ik heb mij tijdens dit project dus beziggehouden met zowel frontend als backend. 
+Ik heb mij tijdens dit project dus beziggehouden met zowel frontend als backend. Ik was dus vaak bezig met verschillende aspecten van de website.
+
 ### Frontend
-In de frontend heb ik veel gewerkt met EJS. Ik heb de templates voor de footer en de header gemaakt, en de detailpagina volledig uitgewerk. In de header heb ik een werkende zoekbalk en linkjes naar de inlog/registreer pagina en naar de homepagina.
-De werkende zoekbalk was nog best ingewikkeld om werkend te krijgen met onze API. Daarom heb ik hulp gevraagd aan Chatgpt om mij hier bij te helpen. Ik heb een apart .js bestand aangemaakt speciaal voor de search functie, zodat dit wat overzichtelijker is.
+In de frontend heb ik veel gewerkt met EJS. Alles wat ik hiervoor nodig had heb ik in de lessen geleerd. Ik heb de templates voor de footer en de header gemaakt, en de detailpagina volledig uitgewerkt. In de header heb ik een werkende zoekbalk en linkjes naar de inlog/registreer pagina en naar de homepagina.
+De werkende zoekbalk was nog best ingewikkeld om werkend te krijgen met onze API. Daarom heb ik hulp gevraagd aan ChatGPT om mij hier bij te helpen. Dit werkte eigenlijk beter dan ik had verwacht omdat ChatGPT meteen wist hoe je films en series aan kon spreken in onze API. Dit was echt handig omdat dit via de API handleiding van TMDB dit niet makkelijk te achterhalen was. Ik heb een apart .js bestand aangemaakt speciaal voor de search functie, zodat dit wat overzichtelijker is.
 <img width="493" alt="Screenshot 2025-04-04 at 14 28 00" src="https://github.com/user-attachments/assets/0e601278-b89d-4d58-93cf-e49996dda002" />
 <img width="1684" alt="Screenshot 2025-04-05 at 23 05 30" src="https://github.com/user-attachments/assets/2d208519-d27f-4dd5-aaf9-2fce95eaf1ca" />
 
+Verder heb ik ook het inlog/registreer formulier aangemaakt en gestyled en deze werkend gekregen met het opslaan van gebruikersnamen wachtwoorden in de database.
 
-Inlog/account aanmaken scherm met css
+Ik heb veel gewerkt aan het maken van de detail pagina van de films. Ik heb ervoor gezorgd dat zowel de posters van de films, als de titel en andere belangrijke details zichtbaar werden gemaakt. Zo heb je dus een overzicht van de film zelf inclusief een korte beschrijving van de film. Ook heb ik een apart deel toegevoegd met de verschillende acteurs/actrices van de films. Ik heb ervoor gezorgd dat dit geen eindeloos lange lijst wordt door het een scrollable list van te maken in pure CSS.
 
+Julius en ik hebben daarna gekeken naar hoe we films konden opslaan in je account. Julius had het voor elkaar gekregen dit werkend te krijgen, waarna ik aan de slag ging met het maken van de opslaan knop in css.
+![Screenshot 2025-04-06 at 01 34 21](https://github.com/user-attachments/assets/d0c3b4ed-e393-4a1c-95ff-a10a3f7692f0)
 
-In deze eerste weken heb ik dus ook een basis layout gemaakt in HTML en CSS met verschillende placeholders om zo gemakkelijk later onze content erin kunnen zetten. Ook heb ik gewerkt met EJS. Ik heb verschillende tutorials en artikels bekeken en gelezen om dit zo goed mogelijk te kunnen doen. Hierbij heb ik natuurljk ook gekeken hoe vergelijkbare sites dit hebben aangepakt en hier wat onderzoek naar gedaan, en dit toegepast in mijn eerste template. Deze kan uiteraard nog veranderen naarmate onze front-ender een compleet design klaar heeft, en wanneer we het er over eens zijn. 
+snippits van de CSS:
+
+<img width="259" alt="Screenshot 2025-04-06 at 01 36 16" src="https://github.com/user-attachments/assets/72bca548-0a1c-4c68-aa42-4e7706824f90" />
+
+<img width="468" alt="Screenshot 2025-04-06 at 01 36 49" src="https://github.com/user-attachments/assets/84f1f127-accb-4a86-bb9c-b50c83a1f20e" />
+
+Verder heb ik er natuurlijk voor gezorgd dat de buttons een hover hebben zodat de gebruiker ook weet dat je er wat mee kan, ook een cursor: pointer; is overal gebruikt.
 
 ### Backend
+In de backend heb ik veel gewerkt met routes. Zo heb ik verschillende routes aangemaakt voor de homepagina, registratiepagina, loginpagina, accountpagina, uploaden van profielfoto, films opslaan/verwijderen, detailpagina en uitloggen. Zo, dat zijn er nogal een aantal.
 
+Voor de homepagina heb ik een route gemaakt die gegevens ophaalt van de TMDB API en deze toont op de homepagina. Voor de login/registratie pagina heb ik ook twee aparte routes aangemaakt die de formulieren toont voor het aanmaken van een account of het inloggen hiervan. Hierbij wordt het wachtwoord en de gebruikersnaam gecontroleerd tegen de opgeslagen versie in de database.
+
+<img width="689" alt="Screenshot 2025-04-06 at 02 08 50" src="https://github.com/user-attachments/assets/c1e9d260-3434-4dfc-81ef-fc987ad26f24" />
+
+De route voor de account-pagina zorgt ervoor dat de gebruikersgegevens worden getoond, inclusief de profielfoto en de opgeslagen films.
+
+Ik heb ook een route gemaakt voor zowel het toevoegen als het verwijderen van films uit je favorieten lijst op je account. Deze route zorgt ervoor dat de movieID, title en poster path worden opgeslagen in een array in de database.
+
+<img width="415" alt="Screenshot 2025-04-06 at 02 13 53" src="https://github.com/user-attachments/assets/2b8d828c-3e0f-484e-8444-c4a6b72fc040" />
+
+Ook heb ik me dus bezig gehouden met Multer om zo een profielfoto toe te kunnen voegen. Het implementeren van Multer zelf was eigenlijk niet heel ingewikkeld en ging volgens plan. Helaas ging het integreren niet zo goed. Ik heb Multer laat in ons process nog toegevoegd om zo de site wat aantrekkelijker te maken. Dit lukte eerst goed door de profielfoto te tonen op de account-pagina, boven de opgeslagen films en account details. Helaas werd er daarna een stuk code gepushed waardoor dit niet meer werkte. Ik heb met meerdere studenten geprobeerd dit probleem op te lossen en dat lukte tot op zekere hoogte. Ik kan nu wel weer de profielfoto aanpassen, maar ik kan deze totaal niet meer op de juiste positie krijgen, wat ik ook maar probeer. Zowel in de CSS als in de HTML is er niks wat mij erop wijst wat er fout gaat. Ik heb ook de hulp van AI ingeschakeld, maar helaas had de AI ook geen oplossing voor mijn probleem. Het was al te laat in het process om dit nog recht te zetten, dus de looks zijn niet perfect, maar het systeem zelf werkt wel. Het lukt ook om de profielfoto's op te slaan in de database.
+
+<img width="817" alt="Screenshot 2025-04-06 at 01 57 57" src="https://github.com/user-attachments/assets/afe75a8d-3bbd-44b9-811c-4f6e9be40408" />
+<img width="605" alt="Screenshot 2025-04-06 at 02 00 42" src="https://github.com/user-attachments/assets/02605b87-588a-48a6-be8c-6740913c61d2" />
 
 
 
 ## Documentatie
-
+Ik heb voor dit project niet aan de ReadMe gezeten, dus hier kan ik helaas niet veel over vertellen.
 
 We hebben als groepje een aantal coding standards opgesteld waar we ons aan moeten gaan houden. Dit hebben we gedaan zodat de code overal ongeveer hetzelfde in elkaar zit, ondanks dat dit misschien door iemand anders is geschreven. Zo gebruiken we bijvoorbeeld de 'Prettier: code formatter' om de code er als een geheel uit te laten zien. 
 
-Ik heb veel gewerkt aan het maken van de detail pagina van de films. Ik heb ervoor gezorgd dat zowel de posters van de films, als de titel en andere belangrijke details zichtbaar werden gemaakt. Zo heb je dus een overzicht van de film zelf inclusief een korte beschrijving van de film. Ook heb ik een apart deel toegevoegd met de verschillende acteurs/actrices van de films. Ik heb ervoor gezorgd dat dit geen eindeloos lange lijst wordt door het een scrollable list van te maken in pure CSS.
-
-Julius en ik hebben daarna gekeken naar hoe we films konden opslaan in je account. Julius had. het voor elkaar gekregen dit werkend te krijgen, waarna ik aan de slag ging met het maken van de opslaan knop.
-<img width="1728" alt="Screenshot 2025-03-28 at 14 21 54" src="https://github.com/user-attachments/assets/6399bd78-73c6-4de5-9866-00d70939e5c5" />
-
-
 # 4. Evalueren
 ## Productfeedback
+Tijdens ons proces heb ik regelmatig samen met een andere teamgenoot gevraagd aan verschillende mensen om ons heen wat ze van ons product vonden. We vroegen ze hierbij ook om eventuele tips die ze voor ons hebben. Zo hebben we best een aantal keer gehad dat we even net niet lekker wisten hoe iets gepositioneerd moest worden, dus vroegen we het aan mensen om ons heen. Deze gaven dan vaak een duidelijke voorkeur inclusief een onderbouwing voor deze voorkeur. Zodra de keuze door iemand was gemaakt, vroegen we aan andere mensen of ze het hier dan ook mee eens waren. Deze feedback namen we dan op in onze notities zodat we dit duidelijk voor ons hadden.
 
 # 5. Samen Ontwerpen
 ## Feedback op teamrol
 
 ## Hulp Vragen
+Ik heb regelmatig de docenten om hulp gevraagd bij specifieke problemen waar mijn teamgenoten en ik tegenaan liepen. Vaak probeerde we eerst hulp te vragen aan medestudenten, maar als deze ons niet verder konden helpen vroegen we het vaak ook nog aan een AI zoals ChatGPT. Maar omdat ChatGPT niet altijd consistent is in zijn antwoorden moesten we dus soms vragen stellen aan de docenten. Deze hebben mij al een paar keer echt uit de problemen geholpen als ik echt ergens niet uitkwam. Als ik om hulp heb gevraagd krijg ik vaak ook een extra duidelijke uitleg over wat er fout is gegaan en hoe ik dit de volgende keer zelf kan proberen op te lossen.
 
 # 6.1 Georganiseerd Ontwerpen
 ## Projectplanning
@@ -85,8 +105,17 @@ Julius en ik hebben daarna gekeken naar hoe we films konden opslaan in je accoun
 
 # 6.2 Professioneel Ontwerpen
 ## Zelfreflectie
+Het lastigste aan dit project vond ik toch het werken in teams (Al zou je denken dat de stof het aller moeilijkste zou zijn). Het was de eerste keer dat we op zo'n soort manier in een team aan het werk gingen en dat was vaak toch nog best ingewikkeld. We hadden wel verschillende afspraken gemaakt over dat iedereen werkt op zijn of haar eigen brach, maar dit bleek al snel lastiger dan gedacht. Als je iets aan het maken was wat kon conflicteren met iemands anders code, was het vaak lastig om dit makkelijk op te lossen. Gelukkig konden we dit wel vaak samen met elkaar oplossen zonder al te veel gedoe. Ook het communiceren wanneer je iets nieuws gedaan hebt en dat hebt gepushed was soms lastig. Het was wel eens dat je nog op een iets oudere code versie aan het werk was, en dat iemand een nieuwe versie had gepushed, waardoor je code weer door elkaar werd geschud. 
+
+Ik heb het gevoel dat ik tijdens dit project toch best vaak 'de leiding' nam. Ik was vaak degene die samenvat wat er nog gedaan moet worden en hoe we dit volgens mij het beste kunnen aanpakken. Ook heb ik een aantal keer mijn team een beetje wakker moeten schudden om ze bezig te houden.
+
+Maar deze ervaringen hebben mij wel veel geleerd. Het komt natuurlijk veel voor dat samenwerken niet perfect verloopt en zo gaat het nou eenmaal, ook in de echte wereld. Ik kan dus mijn inzichten zeker wel goed gebruiken voor toekomstige projecten (niet alleen teamprojecten overigens).
+
 
 ## Presenteren
+Tijdens de verschillende feedbacksessies die ik heb gehad heb ik meerdere keren gepresenteerd waar ik mee bezig ben geweest de afgelopen keren. Ik laat de code zien, en ik laat de site zelf zien om zo mijn voortgang te visualiseren aan de mensen die meekijken.
+
+Ook heb ik tijdens deze presentaties feedback gekregen over wat ik precies moest laten zien in bijvoorbeeld deze persoonlijke wiki. Na de feedback is dit wel duidelijker geworden, maar toch vind ik het nog steeds lastig om hier echt een goede houvast bij te hebben. Ik gebruik nu de rubric hiervoor, maar ik had graag wat meer duidelijkheid willen hebben in wat er exact in deze wiki zou moeten.
 
 # 8.1 Vakkundig Ontwerpen
 ## Standaarden
