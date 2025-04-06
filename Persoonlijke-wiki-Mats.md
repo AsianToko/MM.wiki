@@ -31,10 +31,12 @@ We hebben gezamenlijk een brainstorm sessie gehouden waarin we onze vier persoon
 <img width="881" alt="Screenshot 2025-02-28 at 16 08 40" src="https://github.com/user-attachments/assets/f1126a5f-e0ba-4ab6-9086-1fbee2c96f18" />
 
 ## Visueel Communiceren 
-Tijdens ons project heb ik mij bijna niet bezig gehouden met het maken van schermschetsen. Ik heb af en toe natuurlijk wel wat input gegeven over bepaalde kleuren, afmetingen of overall look & feel, maar ik had hier niet de leiding in.
+Tijdens ons project heb ik mij bijna niet beziggehouden met het maken van schermschetsen. Ik heb af en toe natuurlijk wel wat input gegeven over bepaalde kleuren, afmetingen of overall look & feel, maar ik had hier niet de leiding in.
 
 ## Stijlgids
-Ik heb voor ons project een stijlgids gemaakt waarin precies alle benodigde basis info in staat voor het maken van onze website. Zo heb ik het lettertype, verschillende lettergrootte en kleuren aangegeven met de juiste hex codes zodat dit niet fout kan gaan.
+Ik heb voor ons project een stijlgids gemaakt waarin precies alle benodigde basis info in staat voor het maken van onze website. Zo heb ik het lettertype, verschillende lettergrootte en kleuren aangegeven met de juiste hex codes zodat dit niet fout kan gaan. Zo is het voor iedereen duidelijk hoe de site zou moeten voelen.
+
+
 ![sijlgids-projecttech](https://github.com/user-attachments/assets/2993c64c-ee67-47a8-b10a-9a21b3432217)
 
 
