@@ -8,6 +8,7 @@ Ik ben op zoek gegaan naar verschillende manieren om de homepagina te maken. Ik 
 
 ### API
 Ik ben later in het project bezig geweest met het maken van de aanbevelingen pagina, daarbij heb ik mij moeten verdiepen in het gebruiken van de API en moest ik een beslissing maken of ik de API in de frontend of de backend wou aanroepen. Ik koos ervoor de API in de backend aan te roepen wat redelijk soepel is verlopen uiteindelijk.
+![image](https://github.com/user-attachments/assets/e5450773-22ed-477d-bb6f-23cb5d684af7)
 
 
 # 2. Verbeelden en conceptualiseren
