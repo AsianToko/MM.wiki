@@ -4,7 +4,7 @@
 De website die we hebben gemaakt is voor mensen die graag nieuwe films willen ontdekken die net uit zijn, of binnenkort uitkomen. Deze kunnen ze filteren op genres en films/series.
 
 ### Productdoel
-Nieuwe films ontdekken die passen bij jouw gekozen genres
+Nieuwe films ontdekken die passen bij jouw gekozen genres.
 
 ### Doelgroep
 Bioscoop bezoekers die nieuwe films willen ontdekken die nu in de bioscoop zijn, of binnenkort.
