@@ -63,7 +63,7 @@ Toen dit gedaan was ben ik de veranderingen weer gaan testen met de zelfde mense
 # Samen ontwerpen
 
 ## feedback op teamrol
-ik vroeg regelmattig aan team genoten en aan andere klas genoten wat ze van mijn werk vonden. Ze vonden het ook fijn dat ik de grootste gedeeltes van de back-end op me had genomen. Zelf gaf ik soms wat feedback op me teamgenoten waarin ik soms zij dat het net wat sneller kon want er waarin momenten waar het een beetje vast loopte.
+ik vroeg regelmatig aan teamgenoten en aan andere klasgenoten wat ze van mijn werk vonden. Ze vonden het ook fijn dat ik de grootste gedeelten van de back-end op me had genomen. Zelf gaf ik soms wat feedback op me teamgenoten waarin ik soms zij dat het net wat sneller kon want er waren momenten waar het een beetje vast loopte. 
 
 ## hulp vragen
 ik heb wanneer ik vast loopte help gevraagd aan vrienden en klas genoten en als die het niet wisten of aan een docent of chatgpt. me vrienden hebben me zeker veel geholpen chatgpt heeft me met mixed resultaten ook wel geholpen maar ik merkte wel dat ik hem vaak in een hele specefieke richting op moest sturen om te krijgen wat ik echt wilde.
