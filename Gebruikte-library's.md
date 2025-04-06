@@ -23,3 +23,5 @@ Hiermee kunnen gebruikers een profielfoto uploaden. Deze foto wordt tijdelijk op
 Gebruikt om de token van de TMDB API op te halen via de backend. Hierdoor kunnen we filmgegevens veilig ophalen.
 * dotenv
 In dit bestand slaan we gevoelige gegevens zoals wachtwoorden en tokens op. Hierdoor worden deze niet zichtbaar in de code of op de server.
+* swiper.js
+Dit gebruiken wij voor de image carousel op de homepagina.
