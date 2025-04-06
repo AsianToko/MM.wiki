@@ -23,9 +23,12 @@ Tijdens het project ben ik vooral bezig geweest met de Frontend, later in het pr
 
 ### EJS
 Ik heb mezelf het meest bezig gehouden met het maken van de homepagina en de aanbevelingen. Voor de image carousel heb ik heel veel iteraties geprobeerd om te kijken op wat voor manier ik de films wou laten zien. Ik ben toen heel lang bezig geweest met het maken van de homepagina met alleen vanilla Html en CSS. Later in het project kwam ik erachter dat wij ook gebruik mochten maken van libraries en heb ik toen de homepagina af kunnen maken met behulp van de Swiper library.
+![image](https://github.com/user-attachments/assets/1558f9d0-8cfe-411e-a561-624ae0e6deb3)
+
 
 #### Recommendations
 Als tweede heb ik de aanbevelingen pagina gemaakt van onze website. Ik heb toen gewerkt met checkboxes en het vertonen van films uit de API afhankelijk van welke checkboxes zijn aangevinkt. Het submitten van de forms on click zonder submit knop duurde langer dan verwacht maar heeft voor mij uiteindelijk een extra ‘flair’ gegeven aan de pagina. Daarna ben ik verder gegaan met de API om te kunnen kiezen welke genres je wilt zien. Dat duurde ook wat langer dan verwacht omdat ik eerst niet door had dat de genre id’s nummers waren in plaats van de namen van de genres zelf.
+![image](https://github.com/user-attachments/assets/e8a445c5-6ea3-4677-bfc3-d87d664a27be)
 
 # 4. Evalueren
 ## Productfeedback
