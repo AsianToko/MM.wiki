@@ -8,8 +8,8 @@ We hebben een line limit van 80. Zo hebben we geen eindeloos lange zinnen.
 Prettier voegt automatisch een punt comma toe aan het einde van de zin.
 Onze tab width neemt automatisch 2 spaces in beslag.
 
-## Classes en ID's
-Verder hebben we besloten dat wanneer je een class of ID aanmaakt, deze altijd in het engels is. Hierdoor is er een makkelijke consistentie in de code.
+## Classes, ID's en Functions
+Verder hebben we besloten dat wanneer je een class of ID aanmaakt, deze altijd in het engels is. Hierdoor is er een makkelijke consistentie in de code. Ook structureer classes, id's en functions als volgt: 'vergeetGeenHoofdletters' of 'movie-wrapper'
 
 ## Comments
 Bij ingewikkelde code voegen we altijd comments toe om extra uitleg te geven aan onze mede-codeerders. Bij een blok code zet je de comment erboven, bij een enkele regel code zet je (als dit past) de comment ernaast.
